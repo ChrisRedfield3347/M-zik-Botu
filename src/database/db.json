@@ -1,0 +1,22 @@
+{
+    "guilds": {
+        "1221578363634847845": {
+            "djRole": null,
+            "stay247": true,
+            "playlists": {},
+            "stats": {
+                "totalSongs": 19,
+                "totalTime": 0
+            }
+        },
+        "1520011426633220198": {
+            "djRole": null,
+            "stay247": false,
+            "playlists": {},
+            "stats": {
+                "totalSongs": 4,
+                "totalTime": 0
+            }
+        }
+    }
+}
